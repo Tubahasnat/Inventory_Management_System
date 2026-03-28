@@ -76,24 +76,6 @@ List & Dictionary Operations
 File Execution (if __name__ == "__main__":)
 
 
-
-#### How to Run
-
-* Clone this repository:
-
-git clone https://github.com/your-username/inventory-management-system.git
-
-
-* Navigate to the project folder:
-
-cd inventory-management-system
-
-
-* Run the program:
-
-python inventory.py
-
-
 ##### Future Improvements
 
 Add database/file support to save products & orders.
